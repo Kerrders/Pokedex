@@ -7,6 +7,10 @@ updates:
       day: monday
       time: "07:00"
       timezone: Europe/Berlin
+    groups:
+      angular:
+        patterns:
+          - "@angular/*"
     open-pull-requests-limit: 10
     labels:
       - dependencies
